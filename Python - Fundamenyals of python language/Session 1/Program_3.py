@@ -1,0 +1,7 @@
+print("Python Poster Day")
+print("LDRP, Gandhinagar")
+print("1. Web Apps - Ex. Zomato")
+print("1. Data Science - Ex. Flipkart")
+print("1. Automation - Ex. TCS")
+print("1. Artificial Intelligence - Ex. Ather")
+print("1. Desktop Apps - Ex. Zoho")
